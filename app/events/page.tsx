@@ -34,20 +34,20 @@ export default function EventsPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {spaces.map((s) => (
-            <div key={s.eyebrow} className="bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#1F2A1E]/8">
+            <div key={s.eyebrow} className="bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#12301f]/8">
               <div className="aspect-[16/10]">
                 <img src={s.img} alt={s.title} className="w-full h-full object-cover" />
               </div>
               <div className="p-6 sm:p-8 space-y-4">
-                <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+                <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
                   {s.eyebrow}
                 </p>
-                <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#1F2A1E]">{s.title}</h2>
-                <p className="text-xs font-medium text-[#263B25]">{s.meta}</p>
-                <p className="text-sm text-[#5A6358] leading-relaxed">{s.desc}</p>
+                <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#12301f]">{s.title}</h2>
+                <p className="text-xs font-medium text-[#06914e]">{s.meta}</p>
+                <p className="text-sm text-[#4f6d58] leading-relaxed">{s.desc}</p>
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 bg-[#263B25] text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#1E301D]"
+                  className="inline-flex items-center gap-2 bg-[#06914e] text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#04783f]"
                 >
                   <span>{s.cta}</span>
                   <ArrowRightIcon className="w-4 h-4" />

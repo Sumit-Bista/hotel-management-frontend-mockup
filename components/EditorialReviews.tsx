@@ -24,12 +24,12 @@ const quotes = [
 
 export default function EditorialReviews() {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-[#1F2A1E]/10">
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-[#12301f]/10">
       <div className="mb-10 max-w-xl">
-        <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+        <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
           GUEST &amp; PRESS NOTES
         </p>
-        <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-medium text-[#1F2A1E]">
+        <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-medium text-[#12301f]">
           Stories from the Sanctuary
         </h2>
       </div>
@@ -38,19 +38,19 @@ export default function EditorialReviews() {
         {quotes.map((item) => (
           <article
             key={item.num}
-            className="flex flex-col justify-between rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-6 sm:p-7"
+            className="flex flex-col justify-between rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-6 sm:p-7"
           >
             <div>
               <span className="font-serif text-2xl font-medium text-[#C8B08A] tabular-nums">
                 {item.num}
               </span>
-              <blockquote className="mt-4 text-sm leading-relaxed text-[#1F2A1E]">
+              <blockquote className="mt-4 text-sm leading-relaxed text-[#12301f]">
                 &ldquo;{item.quote}&rdquo;
               </blockquote>
             </div>
-            <footer className="mt-6 border-t border-[#1F2A1E]/10 pt-4">
-              <p className="text-sm font-medium text-[#1F2A1E]">{item.author}</p>
-              <p className="text-xs text-[#5A6358] mt-0.5">{item.source}</p>
+            <footer className="mt-6 border-t border-[#12301f]/10 pt-4">
+              <p className="text-sm font-medium text-[#12301f]">{item.author}</p>
+              <p className="text-xs text-[#4f6d58] mt-0.5">{item.source}</p>
             </footer>
           </article>
         ))}

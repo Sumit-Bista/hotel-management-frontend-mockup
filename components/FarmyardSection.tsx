@@ -33,7 +33,7 @@ const farmItems = [
 
 export default function FarmyardSection() {
   return (
-    <section className="bg-[#FBF9F4] py-16 lg:py-20 border-y border-[#1F2A1E]/8">
+    <section className="bg-[#FBF9F4] py-16 lg:py-20 border-y border-[#12301f]/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-3">
@@ -47,18 +47,18 @@ export default function FarmyardSection() {
           </div>
 
           <div className="lg:col-span-3 space-y-4">
-            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
               THE FARMYARD EXPERIENCE
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#1F2A1E] leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#12301f] leading-tight">
               Experience Farm Life
             </h2>
-            <p className="text-sm text-[#5A6358] leading-relaxed">
+            <p className="text-sm text-[#4f6d58] leading-relaxed">
               Gather warm morning eggs, walk through pesticide-free vegetable rows, and meet our gentle farm animals alongside local caretakers.
             </p>
             <Link
               href="/farmyard"
-              className="inline-flex items-center gap-2 bg-[#263B25] text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#1E301D]"
+              className="inline-flex items-center gap-2 bg-[#06914e] text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#04783f]"
             >
               <span>Book a Farm Experience</span>
               <ArrowRightIcon className="w-3.5 h-3.5" />
@@ -76,11 +76,11 @@ export default function FarmyardSection() {
                       alt={item.title}
                       className="w-full h-full object-cover"
                     />
-                    <span className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-full bg-[#FBF9F4] text-[#263B25] flex items-center justify-center shadow-sm">
+                    <span className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-full bg-[#FBF9F4] text-[#06914e] flex items-center justify-center shadow-sm">
                       <Icon className="w-4 h-4" />
                     </span>
                   </div>
-                  <p className="text-xs font-medium text-[#1F2A1E] leading-snug">
+                  <p className="text-xs font-medium text-[#12301f] leading-snug">
                     {item.title}
                   </p>
                 </Link>

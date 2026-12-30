@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
-      <body className="font-sans bg-[#F7F4EC] text-[#1F2A1E] antialiased min-h-screen flex flex-col">
+      <body className="font-sans bg-[#F7F4EC] text-[#12301f] antialiased min-h-screen flex flex-col">
         <TopBar />
         <Navbar />
         <main className="flex-1">{children}</main>

@@ -55,16 +55,16 @@ export default function ExperiencesPage() {
           {items.map((item) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#1F2A1E]/8">
+              <div key={item.title} className="bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#12301f]/8">
                 <div className="relative aspect-[4/3]">
                   <img src={item.img} alt={item.title} className="w-full h-full object-cover" />
-                  <span className="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-[#FBF9F4] text-[#263B25] flex items-center justify-center shadow">
+                  <span className="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-[#FBF9F4] text-[#06914e] flex items-center justify-center shadow">
                     <Icon className="w-4 h-4" />
                   </span>
                 </div>
                 <div className="p-6 space-y-2">
-                  <h2 className="font-serif text-2xl font-medium text-[#1F2A1E]">{item.title}</h2>
-                  <p className="text-sm text-[#5A6358] leading-relaxed">{item.desc}</p>
+                  <h2 className="font-serif text-2xl font-medium text-[#12301f]">{item.title}</h2>
+                  <p className="text-sm text-[#4f6d58] leading-relaxed">{item.desc}</p>
                 </div>
               </div>
             );

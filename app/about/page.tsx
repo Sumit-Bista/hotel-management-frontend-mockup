@@ -39,18 +39,18 @@ export default function AboutPage() {
             />
           </div>
           <div className="lg:col-span-6 space-y-4">
-            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
               OUR STORY
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#1F2A1E]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#12301f]">
               Where Hospitality Meets Harvest
             </h2>
-            <p className="text-sm text-[#5A6358] leading-relaxed">
+            <p className="text-sm text-[#4f6d58] leading-relaxed">
               Conceived as a peaceful retreat in Sarlahi, Terai, Green Haven invites guests to slow down and experience rural Nepal without sacrificing comfort. Every suite opens toward shaded gardens, tranquil water, or grazing pastures.
             </p>
             <Link
               href="/rooms"
-              className="inline-flex items-center gap-2 bg-[#263B25] text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#1E301D]"
+              className="inline-flex items-center gap-2 bg-[#06914e] text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#04783f]"
             >
               <span>Explore Stays</span>
               <ArrowRightIcon className="w-4 h-4" />
@@ -60,9 +60,9 @@ export default function AboutPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {pillars.map((p) => (
-            <div key={p.title} className="bg-[#FBF9F4] rounded-2xl p-6 border border-[#1F2A1E]/8 space-y-2">
-              <h3 className="font-serif text-xl font-medium text-[#1F2A1E]">{p.title}</h3>
-              <p className="text-sm text-[#5A6358] leading-relaxed">{p.desc}</p>
+            <div key={p.title} className="bg-[#FBF9F4] rounded-2xl p-6 border border-[#12301f]/8 space-y-2">
+              <h3 className="font-serif text-xl font-medium text-[#12301f]">{p.title}</h3>
+              <p className="text-sm text-[#4f6d58] leading-relaxed">{p.desc}</p>
             </div>
           ))}
         </div>

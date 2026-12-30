@@ -20,33 +20,33 @@ const events = [
 
 export default function EventsSection() {
   return (
-    <section className="bg-[#FBF9F4] py-16 lg:py-20 border-y border-[#1F2A1E]/8">
+    <section className="bg-[#FBF9F4] py-16 lg:py-20 border-y border-[#12301f]/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {events.map((ev) => (
             <div
               key={ev.eyebrow}
-              className="grid grid-cols-1 sm:grid-cols-2 bg-[#F7F4EC] rounded-2xl overflow-hidden border border-[#1F2A1E]/8"
+              className="grid grid-cols-1 sm:grid-cols-2 bg-[#F7F4EC] rounded-2xl overflow-hidden border border-[#12301f]/8"
             >
               <div className="aspect-[4/3] sm:aspect-auto sm:h-full">
                 <img src={ev.img} alt={ev.title} className="w-full h-full object-cover" />
               </div>
               <div className="p-6 sm:p-7 flex flex-col justify-between gap-5">
                 <div className="space-y-3">
-                  <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+                  <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
                     {ev.eyebrow}
                   </p>
-                  <h3 className="font-serif text-2xl font-medium text-[#1F2A1E] leading-snug">
+                  <h3 className="font-serif text-2xl font-medium text-[#12301f] leading-snug">
                     {ev.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#5A6358] leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#4f6d58] leading-relaxed">
                     {ev.desc}
                   </p>
                 </div>
                 <div>
                   <Link
                     href="/events"
-                    className="inline-flex items-center gap-2 bg-[#263B25] text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#1E301D]"
+                    className="inline-flex items-center gap-2 bg-[#06914e] text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#04783f]"
                   >
                     <span>{ev.cta}</span>
                     <ArrowRightIcon className="w-3.5 h-3.5" />

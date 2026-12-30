@@ -99,7 +99,7 @@ function FileSlot({
   const [error, setError] = useState("");
   return (
     <div className="space-y-1.5">
-      <div className="flex flex-col rounded-xl border border-dashed border-[#1F2A1E]/25 bg-white p-5">
+      <div className="flex flex-col rounded-xl border border-dashed border-[#12301f]/25 bg-white p-5">
         <label className="relative flex min-h-[140px] cursor-pointer flex-col items-center justify-center gap-2 text-center">
           <input
             type="file"
@@ -122,26 +122,26 @@ function FileSlot({
                 <img
                   src={file.preview}
                   alt={label}
-                  className="aspect-[16/10] w-full rounded-lg object-cover border border-[#1F2A1E]/10"
+                  className="aspect-[16/10] w-full rounded-lg object-cover border border-[#12301f]/10"
                 />
               ) : (
-                <span className="flex h-36 w-full items-center justify-center rounded-lg border border-[#1F2A1E]/10 bg-[#F7F4EC] text-[#263B25]">
+                <span className="flex h-36 w-full items-center justify-center rounded-lg border border-[#12301f]/10 bg-[#F7F4EC] text-[#06914e]">
                   <DocumentIcon className="h-9 w-9" />
                 </span>
               )}
               <div className="min-w-0">
-                <p className="text-[11px] uppercase tracking-wider text-[#5A6358]">{label}</p>
-                <p className="truncate text-xs sm:text-sm font-medium text-[#1F2A1E]">{file.name}</p>
-                <p className="text-[11px] text-[#263B25] underline mt-0.5">Replace file</p>
+                <p className="text-[11px] uppercase tracking-wider text-[#4f6d58]">{label}</p>
+                <p className="truncate text-xs sm:text-sm font-medium text-[#12301f]">{file.name}</p>
+                <p className="text-[11px] text-[#06914e] underline mt-0.5">Replace file</p>
               </div>
             </div>
           ) : (
             <>
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#F7F4EC] text-[#263B25]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#F7F4EC] text-[#06914e]">
                 <CameraIcon className="h-5 w-5" />
               </span>
-              <span className="text-sm font-medium text-[#1F2A1E]">Add photo</span>
-              <span className="text-[11px] text-[#5A6358]">{hint}</span>
+              <span className="text-sm font-medium text-[#12301f]">Add photo</span>
+              <span className="text-[11px] text-[#4f6d58]">{hint}</span>
             </>
           )}
         </label>
@@ -310,7 +310,7 @@ export default function BookingForm({
   }
 
   const stepHeader = (
-    <div className="mb-5 grid grid-cols-2 gap-2 border-b border-[#1F2A1E]/10 pb-4 text-xs">
+    <div className="mb-5 grid grid-cols-2 gap-2 border-b border-[#12301f]/10 pb-4 text-xs">
       {[
         { num: "01", label: "Stay Request", active: stage === 1, done: stage > 1 },
         { num: "02", label: "Pre-Arrival KYC", active: stage === 2, done: stage === 3 },
@@ -319,10 +319,10 @@ export default function BookingForm({
           key={step.num}
           className={`rounded-xl border px-3 py-2 ${
             step.active
-              ? "border-[#263B25] bg-[#263B25] text-white"
+              ? "border-[#06914e] bg-[#06914e] text-white"
               : step.done
-              ? "border-[#263B25]/30 bg-[#E6EEE3] text-[#263B25]"
-              : "border-[#1F2A1E]/10 bg-white text-[#5A6358]"
+              ? "border-[#06914e]/30 bg-[#EAFAF0] text-[#06914e]"
+              : "border-[#12301f]/10 bg-white text-[#4f6d58]"
           }`}
         >
           <span className="font-medium tabular-nums">{step.num}</span> · {step.label}
@@ -333,26 +333,26 @@ export default function BookingForm({
 
   if (stage === 3) {
     return (
-      <div className="rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-6 sm:p-8">
+      <div className="rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-6 sm:p-8">
         {stepHeader}
-        <p className="text-[11px] uppercase tracking-[0.2em] text-[#5A6358]">PRE-ARRIVAL CHECK-IN SAVED</p>
-        <h2 className="mt-2 font-serif text-3xl text-[#1F2A1E]">We are ready to welcome you.</h2>
-        <p className="mt-3 text-sm leading-relaxed text-[#5A6358]">
-          Reference <strong className="font-medium text-[#1F2A1E] tabular-nums">{bookingRef}</strong> for{" "}
-          <strong className="font-medium text-[#1F2A1E]">{room.name}</strong> ({travelers.length} registered traveler
+        <p className="text-[11px] uppercase tracking-[0.2em] text-[#4f6d58]">PRE-ARRIVAL CHECK-IN SAVED</p>
+        <h2 className="mt-2 font-serif text-3xl text-[#12301f]">We are ready to welcome you.</h2>
+        <p className="mt-3 text-sm leading-relaxed text-[#4f6d58]">
+          Reference <strong className="font-medium text-[#12301f] tabular-nums">{bookingRef}</strong> for{" "}
+          <strong className="font-medium text-[#12301f]">{room.name}</strong> ({travelers.length} registered traveler
           {travelers.length === 1 ? "" : "s"}). Our host Suman Adhikari will reach out via{" "}
-          <strong className="font-medium text-[#1F2A1E]">{contactMethod}</strong> with final confirmation.
+          <strong className="font-medium text-[#12301f]">{contactMethod}</strong> with final confirmation.
         </p>
-        <div className="mt-5 rounded-xl border border-[#1F2A1E]/10 bg-white p-4 text-xs text-[#5A6358] space-y-1.5 tabular-nums">
-          <p><strong className="text-[#1F2A1E]">Stay:</strong> {checkIn} to {checkOut} ({nights} night{nights === 1 ? "" : "s"})</p>
-          <p><strong className="text-[#1F2A1E]">Guests:</strong> {guestCount} total{childrenCount ? ` (${childrenCount} child${childrenCount === 1 ? "" : "ren"})` : ""}</p>
-          <p><strong className="text-[#1F2A1E]">Estimated total:</strong> {money(grandTotal)}</p>
+        <div className="mt-5 rounded-xl border border-[#12301f]/10 bg-white p-4 text-xs text-[#4f6d58] space-y-1.5 tabular-nums">
+          <p><strong className="text-[#12301f]">Stay:</strong> {checkIn} to {checkOut} ({nights} night{nights === 1 ? "" : "s"})</p>
+          <p><strong className="text-[#12301f]">Guests:</strong> {guestCount} total{childrenCount ? ` (${childrenCount} child${childrenCount === 1 ? "" : "ren"})` : ""}</p>
+          <p><strong className="text-[#12301f]">Estimated total:</strong> {money(grandTotal)}</p>
         </div>
         <div className="mt-6 flex flex-wrap gap-4">
-          <Link href="/rooms" className="rounded-full bg-[#263B25] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#1E301D]">
+          <Link href="/rooms" className="rounded-full bg-[#06914e] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#04783f]">
             Explore more rooms
           </Link>
-          <button type="button" onClick={() => setStage(2)} className="text-sm text-[#263B25] underline">
+          <button type="button" onClick={() => setStage(2)} className="text-sm text-[#06914e] underline">
             Edit traveler documents
           </button>
         </div>
@@ -364,25 +364,25 @@ export default function BookingForm({
     return (
       <form
         onSubmit={handleStageTwoSubmit}
-        className="space-y-5 rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-5 sm:p-6"
+        className="space-y-5 rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-5 sm:p-6"
       >
         {stepHeader}
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.2em] text-[#5A6358] tabular-nums">
+            <p className="text-[11px] uppercase tracking-[0.2em] text-[#4f6d58] tabular-nums">
               STAGE 2 · REF {bookingRef}
             </p>
-            <h2 className="mt-1 font-serif text-2xl font-medium text-[#1F2A1E]">
+            <h2 className="mt-1 font-serif text-2xl font-medium text-[#12301f]">
               Pre-Arrival Confirmation &amp; Traveler KYC
             </h2>
-            <p className="mt-1 text-xs text-[#5A6358]">
+            <p className="mt-1 text-xs text-[#4f6d58]">
               Register guests for fast Nepal FNMIS &amp; resort check-in. JPG, PNG, or PDF up to 5MB.
             </p>
           </div>
           <button
             type="button"
             onClick={() => setStage(1)}
-            className="text-xs text-[#263B25] underline shrink-0"
+            className="text-xs text-[#06914e] underline shrink-0"
           >
             ← Edit Stage 1
           </button>
@@ -390,11 +390,11 @@ export default function BookingForm({
 
         <div className="space-y-4">
           {travelers.map((traveler, index) => (
-            <div key={index} className="rounded-xl border border-[#1F2A1E]/10 bg-white p-4 space-y-3.5">
-              <div className="flex items-center justify-between gap-3 border-b border-[#1F2A1E]/10 pb-2.5">
-                <h3 className="font-serif text-base font-medium text-[#1F2A1E] tabular-nums">
+            <div key={index} className="rounded-xl border border-[#12301f]/10 bg-white p-4 space-y-3.5">
+              <div className="flex items-center justify-between gap-3 border-b border-[#12301f]/10 pb-2.5">
+                <h3 className="font-serif text-base font-medium text-[#12301f] tabular-nums">
                   Traveler {String(index + 1).padStart(2, "0")}{" "}
-                  {index === 0 && <span className="text-xs font-sans text-[#5A6358]">(Primary Guest)</span>}
+                  {index === 0 && <span className="text-xs font-sans text-[#4f6d58]">(Primary Guest)</span>}
                 </h3>
                 {index > 0 && (
                   <button
@@ -409,7 +409,7 @@ export default function BookingForm({
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <label className="text-xs font-medium text-[#5A6358]">
+                <label className="text-xs font-medium text-[#4f6d58]">
                   Full name (as on ID)
                   <input
                     required
@@ -419,11 +419,11 @@ export default function BookingForm({
                         prev.map((item, idx) => (idx === index ? { ...item, fullName: event.target.value } : item))
                       )
                     }
-                    className="mt-1 w-full rounded-xl border border-[#1F2A1E]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#1F2A1E]"
+                    className="mt-1 w-full rounded-xl border border-[#12301f]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#12301f]"
                     placeholder="Full legal name"
                   />
                 </label>
-                <label className="text-xs font-medium text-[#5A6358]">
+                <label className="text-xs font-medium text-[#4f6d58]">
                   {traveler.docType === "Passport" ? "Country visited from" : "Nationality"}
                   <input
                     required
@@ -433,11 +433,11 @@ export default function BookingForm({
                         prev.map((item, idx) => (idx === index ? { ...item, nationality: event.target.value } : item))
                       )
                     }
-                    className="mt-1 w-full rounded-xl border border-[#1F2A1E]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#1F2A1E]"
+                    className="mt-1 w-full rounded-xl border border-[#12301f]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#12301f]"
                     placeholder={traveler.docType === "Passport" ? "e.g. India, UK, USA" : "e.g. Nepal"}
                   />
                 </label>
-                <label className="text-xs font-medium text-[#5A6358]">
+                <label className="text-xs font-medium text-[#4f6d58]">
                   ID Document Type
                   <select
                     value={traveler.docType}
@@ -448,14 +448,14 @@ export default function BookingForm({
                         )
                       )
                     }
-                    className="mt-1 w-full rounded-xl border border-[#1F2A1E]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#1F2A1E]"
+                    className="mt-1 w-full rounded-xl border border-[#12301f]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#12301f]"
                   >
                     <option value="Citizenship">Citizenship</option>
                     <option value="Driver's License">Driver&apos;s License</option>
                     <option value="Passport">Passport</option>
                   </select>
                 </label>
-                <label className="text-xs font-medium text-[#5A6358]">
+                <label className="text-xs font-medium text-[#4f6d58]">
                   Document Number
                   <input
                     required
@@ -465,7 +465,7 @@ export default function BookingForm({
                         prev.map((item, idx) => (idx === index ? { ...item, docNumber: event.target.value } : item))
                       )
                     }
-                    className="mt-1 w-full rounded-xl border border-[#1F2A1E]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#1F2A1E] tabular-nums"
+                    className="mt-1 w-full rounded-xl border border-[#12301f]/15 bg-[#FBF9F4] px-3 py-2.5 text-sm text-[#12301f] tabular-nums"
                     placeholder="ID / Passport number"
                   />
                 </label>
@@ -526,24 +526,24 @@ export default function BookingForm({
                 },
               ])
             }
-            className="inline-flex items-center gap-1.5 rounded-full border border-[#1F2A1E]/20 bg-white px-4 py-2 text-xs font-medium text-[#1F2A1E] hover:border-[#263B25]"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#12301f]/20 bg-white px-4 py-2 text-xs font-medium text-[#12301f] hover:border-[#06914e]"
           >
             <PlusIcon className="h-3.5 w-3.5" />
             <span>Add traveler ({travelers.length}/{guestCount})</span>
           </button>
         )}
 
-        <div className="flex flex-wrap items-center gap-4 border-t border-[#1F2A1E]/10 pt-4">
+        <div className="flex flex-wrap items-center gap-4 border-t border-[#12301f]/10 pt-4">
           <button
             type="submit"
-            className="w-full sm:w-auto rounded-full bg-[#263B25] px-6 py-3 text-sm font-medium text-white hover:bg-[#1E301D]"
+            className="w-full sm:w-auto rounded-full bg-[#06914e] px-6 py-3 text-sm font-medium text-white hover:bg-[#04783f]"
           >
             Confirm Pre-Arrival Check-In
           </button>
           <button
             type="button"
             onClick={() => setStage(3)}
-            className="text-xs text-[#5A6358] underline"
+            className="text-xs text-[#4f6d58] underline"
           >
             Skip KYC for now (complete at reception)
           </button>
@@ -555,13 +555,13 @@ export default function BookingForm({
   return (
     <form
       onSubmit={handleStageOneSubmit}
-      className="space-y-4 rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-5 sm:p-6"
+      className="space-y-4 rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-5 sm:p-6"
     >
       {stepHeader}
       <h2 className="font-serif text-2xl font-medium">Tell us about your stay</h2>
 
       <fieldset className="space-y-2">
-        <legend className="text-xs font-medium text-[#5A6358]">Booking as</legend>
+        <legend className="text-xs font-medium text-[#4f6d58]">Booking as</legend>
         <div className="grid grid-cols-2 gap-2.5">
           {([
             { value: "individual", label: "Individual" },
@@ -571,8 +571,8 @@ export default function BookingForm({
               key={option.value}
               className={`flex cursor-pointer items-center justify-between rounded-xl border bg-white px-3.5 py-2.5 text-sm ${
                 bookingAs === option.value
-                  ? "border-[#263B25] font-medium text-[#1F2A1E]"
-                  : "border-[#1F2A1E]/15 text-[#5A6358]"
+                  ? "border-[#06914e] font-medium text-[#12301f]"
+                  : "border-[#12301f]/15 text-[#4f6d58]"
               }`}
             >
               <span>{option.label}</span>
@@ -582,7 +582,7 @@ export default function BookingForm({
                 value={option.value}
                 checked={bookingAs === option.value}
                 onChange={() => setBookingAs(option.value)}
-                className="accent-[#263B25]"
+                className="accent-[#06914e]"
               />
             </label>
           ))}
@@ -590,7 +590,7 @@ export default function BookingForm({
       </fieldset>
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Check-in
           <input
             name="checkIn"
@@ -598,10 +598,10 @@ export default function BookingForm({
             required
             value={checkIn}
             onChange={(event) => setCheckIn(event.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E] tabular-nums"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f] tabular-nums"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Check-out
           <input
             name="checkOut"
@@ -610,10 +610,10 @@ export default function BookingForm({
             min={checkIn || undefined}
             value={checkOut}
             onChange={(event) => setCheckOut(event.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E] tabular-nums"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f] tabular-nums"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           {bookingAs === "organization" ? "Organization name" : "Individual name"}
           <input
             name="name"
@@ -621,11 +621,11 @@ export default function BookingForm({
             onChange={(event) => setGuestName(event.target.value)}
             autoComplete={bookingAs === "organization" ? "organization" : "name"}
             required
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f]"
             placeholder={bookingAs === "organization" ? "Organization or company name" : "Your full name"}
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Email address
           <input
             name="email"
@@ -634,11 +634,11 @@ export default function BookingForm({
             onChange={(event) => setEmail(event.target.value)}
             autoComplete="email"
             required
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f]"
             placeholder="you@example.com"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Phone / WhatsApp number
           <input
             name="phone"
@@ -647,24 +647,24 @@ export default function BookingForm({
             onChange={(event) => setPhone(event.target.value)}
             autoComplete="tel"
             required
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E] tabular-nums"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f] tabular-nums"
             placeholder="+977 ..."
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Preferred contact method
           <select
             name="contactMethod"
             value={contactMethod}
             onChange={(event) => setContactMethod(event.target.value as "WhatsApp" | "Email" | "Phone")}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f]"
           >
             <option value="WhatsApp">WhatsApp</option>
             <option value="Email">Email</option>
             <option value="Phone">Phone call</option>
           </select>
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Number of guests
           <select
             name="guests"
@@ -674,7 +674,7 @@ export default function BookingForm({
               setGuestCount(next);
               if (childrenCount >= next) setChildrenCount(Math.max(0, next - 1));
             }}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E] tabular-nums"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f] tabular-nums"
           >
             {Array.from({ length: room.guests }, (_, index) => (
               <option key={index + 1} value={index + 1}>
@@ -683,13 +683,13 @@ export default function BookingForm({
             ))}
           </select>
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Children (under 12)
           <select
             name="children"
             value={childrenCount}
             onChange={(event) => setChildrenCount(Number(event.target.value))}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E] tabular-nums"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f] tabular-nums"
           >
             {Array.from({ length: Math.max(1, guestCount) }, (_, index) => (
               <option key={index} value={index}>
@@ -700,10 +700,10 @@ export default function BookingForm({
         </label>
       </div>
 
-      <fieldset className="space-y-3 border-t border-[#1F2A1E]/10 pt-4">
-        <legend className="font-serif text-xl font-medium text-[#1F2A1E]">Identity &amp; photo verification</legend>
+      <fieldset className="space-y-3 border-t border-[#12301f]/10 pt-4">
+        <legend className="font-serif text-xl font-medium text-[#12301f]">Identity &amp; photo verification</legend>
         <div className="space-y-1.5">
-          <span className="block text-xs font-medium text-[#5A6358]">Document type</span>
+          <span className="block text-xs font-medium text-[#4f6d58]">Document type</span>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             {([
               { value: "citizenship", label: "Citizenship" },
@@ -714,8 +714,8 @@ export default function BookingForm({
                 key={doc.value}
                 className={`flex cursor-pointer items-center justify-between rounded-xl border bg-white px-3 py-2.5 text-xs sm:text-sm ${
                   idType === doc.value
-                    ? "border-[#263B25] font-medium text-[#1F2A1E]"
-                    : "border-[#1F2A1E]/15 text-[#5A6358]"
+                    ? "border-[#06914e] font-medium text-[#12301f]"
+                    : "border-[#12301f]/15 text-[#4f6d58]"
                 }`}
               >
                 <span>{doc.label}</span>
@@ -725,7 +725,7 @@ export default function BookingForm({
                   value={doc.value}
                   checked={idType === doc.value}
                   onChange={() => setIdType(doc.value)}
-                  className="accent-[#263B25]"
+                  className="accent-[#06914e]"
                 />
               </label>
             ))}
@@ -733,20 +733,20 @@ export default function BookingForm({
         </div>
 
         <div className={`grid grid-cols-1 gap-3 ${idType === "passport" ? "sm:grid-cols-2" : ""}`}>
-          <label className="text-xs font-medium text-[#5A6358]">
+          <label className="text-xs font-medium text-[#4f6d58]">
             {idType === "citizenship"
               ? "Citizenship number"
               : idType === "license"
               ? "Driver's license number"
               : "Passport number"}
             <div className="relative mt-1.5">
-              <IdentificationIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5A6358]" />
+              <IdentificationIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#4f6d58]" />
               <input
                 name="idNumber"
                 required
                 value={idNumber}
                 onChange={(event) => setIdNumber(event.target.value)}
-                className="w-full rounded-xl border border-[#1F2A1E]/15 bg-white py-3 pl-9 pr-3 text-sm text-[#1F2A1E] tabular-nums"
+                className="w-full rounded-xl border border-[#12301f]/15 bg-white py-3 pl-9 pr-3 text-sm text-[#12301f] tabular-nums"
                 placeholder={
                   idType === "citizenship"
                     ? "e.g. 12-01-75-01234"
@@ -759,14 +759,14 @@ export default function BookingForm({
           </label>
 
           {idType === "passport" && (
-            <label className="text-xs font-medium text-[#5A6358]">
+            <label className="text-xs font-medium text-[#4f6d58]">
               Country visited from
               <input
                 name="originCountry"
                 required
                 value={originCountry}
                 onChange={(event) => setOriginCountry(event.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E]"
+                className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f]"
                 placeholder="e.g. India, United Kingdom, USA"
               />
             </label>
@@ -774,7 +774,7 @@ export default function BookingForm({
         </div>
 
         <div className="space-y-1.5">
-          <span className="block text-xs font-medium text-[#5A6358]">
+          <span className="block text-xs font-medium text-[#4f6d58]">
             Photo verification (
             {idType === "citizenship"
               ? "Citizenship"
@@ -803,20 +803,20 @@ export default function BookingForm({
         </div>
       </fieldset>
 
-      <label className="block text-xs font-medium text-[#5A6358]">
+      <label className="block text-xs font-medium text-[#4f6d58]">
         Anything we should know? <span className="font-normal">(optional)</span>
         <textarea
           name="notes"
           rows={3}
           value={notes}
           onChange={(event) => setNotes(event.target.value)}
-          className="mt-1.5 w-full resize-y rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-3 text-sm text-[#1F2A1E]"
+          className="mt-1.5 w-full resize-y rounded-xl border border-[#12301f]/15 bg-white px-3 py-3 text-sm text-[#12301f]"
           placeholder="Arrival time, dietary notes, or questions"
         />
       </label>
 
-      <fieldset className="border-t border-[#1F2A1E]/10 pt-4">
-        <legend className="font-serif text-xl font-medium text-[#1F2A1E]">Add transfers &amp; experiences</legend>
+      <fieldset className="border-t border-[#12301f]/10 pt-4">
+        <legend className="font-serif text-xl font-medium text-[#12301f]">Add transfers &amp; experiences</legend>
         <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
           {services.map((service) => {
             const checked = selectedServices.includes(service.name);
@@ -824,13 +824,13 @@ export default function BookingForm({
               <label
                 key={service.name}
                 className={`flex cursor-pointer items-center gap-3 rounded-xl border bg-white p-2.5 transition ${
-                  checked ? "border-[#263B25]" : "border-[#1F2A1E]/10 hover:border-[#263B25]/40"
+                  checked ? "border-[#06914e]" : "border-[#12301f]/10 hover:border-[#06914e]/40"
                 }`}
               >
                 <img src={service.image} alt="" className="h-14 w-16 shrink-0 rounded-lg object-cover" />
                 <span className="min-w-0 flex-1">
-                  <span className="block text-sm font-medium text-[#1F2A1E]">{service.name}</span>
-                  <span className="mt-0.5 block text-[11px] text-[#5A6358] tabular-nums">
+                  <span className="block text-sm font-medium text-[#12301f]">{service.name}</span>
+                  <span className="mt-0.5 block text-[11px] text-[#4f6d58] tabular-nums">
                     {service.rate ? `${money(service.rate)} · ${service.unit}` : service.unit}
                   </span>
                 </span>
@@ -846,7 +846,7 @@ export default function BookingForm({
                         : current.filter((name) => name !== service.name)
                     )
                   }
-                  className="mr-1 h-4 w-4 shrink-0 accent-[#263B25]"
+                  className="mr-1 h-4 w-4 shrink-0 accent-[#06914e]"
                 />
               </label>
             );
@@ -854,12 +854,12 @@ export default function BookingForm({
         </div>
       </fieldset>
 
-      <section aria-live="polite" className="rounded-2xl border border-[#1F2A1E]/10 bg-[#F7F4EC] p-4">
+      <section aria-live="polite" className="rounded-2xl border border-[#12301f]/10 bg-[#F7F4EC] p-4">
         <h3 className="font-serif text-xl font-medium">Price estimate</h3>
-        <p className="mt-1 text-[11px] text-[#5A6358]">
+        <p className="mt-1 text-[11px] text-[#4f6d58]">
           Includes daily farm breakfast, morning garden walk, Wi-Fi &amp; local taxes.
         </p>
-        <div className="mt-3 space-y-2 text-sm text-[#5A6358] tabular-nums">
+        <div className="mt-3 space-y-2 text-sm text-[#4f6d58] tabular-nums">
           <div className="flex justify-between gap-4">
             <span>
               Room · {nights} night{nights === 1 ? "" : "s"} × {money(room.price)}
@@ -877,7 +877,7 @@ export default function BookingForm({
             );
           })}
         </div>
-        <div className="mt-4 flex items-center justify-between border-t border-[#1F2A1E]/15 pt-4 text-[#1F2A1E]">
+        <div className="mt-4 flex items-center justify-between border-t border-[#12301f]/15 pt-4 text-[#12301f]">
           <span className="font-medium">Estimated total</span>
           <span className="font-serif text-2xl font-semibold tabular-nums">{money(grandTotal)}</span>
         </div>
@@ -887,7 +887,7 @@ export default function BookingForm({
 
       <button
         type="submit"
-        className="w-full rounded-full bg-[#263B25] px-6 py-3 text-sm font-medium text-white hover:bg-[#1E301D] sm:w-auto"
+        className="w-full rounded-full bg-[#06914e] px-6 py-3 text-sm font-medium text-white hover:bg-[#04783f] sm:w-auto"
       >
         Continue to Pre-Arrival Check-In
       </button>

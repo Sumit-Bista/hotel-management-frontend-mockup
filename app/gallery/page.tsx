@@ -29,7 +29,7 @@ export default function GalleryPage() {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-[#FBF9F4] mb-2">
                 <img src={p.img} alt={p.label} className="w-full h-full object-cover" />
               </div>
-              <p className="text-xs font-medium text-[#5A6358]">{p.label}</p>
+              <p className="text-xs font-medium text-[#4f6d58]">{p.label}</p>
             </div>
           ))}
         </div>

@@ -40,14 +40,14 @@ export default function DiningSection() {
               className="group relative aspect-[4/3] rounded-2xl overflow-hidden block"
             >
               <img src={d.img} alt={d.title} className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#182617]/90 via-[#182617]/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#064e3b]/90 via-[#064e3b]/30 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 flex items-end justify-between gap-3 sm:gap-4 text-white">
                 <div className="min-w-0">
                   <Icon className="w-5 h-5 text-[#C8B08A] mb-1.5 sm:mb-2" />
                   <h3 className="font-serif text-xl sm:text-2xl font-medium">{d.title}</h3>
                   <p className="text-xs text-white/80 mt-1">{d.desc}</p>
                 </div>
-                <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#FBF9F4] text-[#1F2A1E] flex items-center justify-center shrink-0 group-hover:bg-[#C8B08A]">
+                <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#FBF9F4] text-[#12301f] flex items-center justify-center shrink-0 group-hover:bg-[#C8B08A]">
                   <ArrowRightIcon className="w-4 h-4" />
                 </span>
               </div>

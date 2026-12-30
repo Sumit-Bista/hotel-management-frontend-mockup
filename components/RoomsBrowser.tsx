@@ -64,14 +64,14 @@ export default function RoomsBrowser({
     <div className="space-y-12">
       <form
         onSubmit={handleFilter}
-        className="rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-5 sm:p-6"
+        className="rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-5 sm:p-6"
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <div>
-            <p className="text-[11px] tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] tracking-[0.2em] uppercase text-[#4f6d58]">
               FILTER AVAILABLE ROOMS
             </p>
-            <h2 className="font-serif text-xl font-medium text-[#1F2A1E] mt-1">
+            <h2 className="font-serif text-xl font-medium text-[#12301f] mt-1">
               Check dates &amp; number of people
             </h2>
           </div>
@@ -79,7 +79,7 @@ export default function RoomsBrowser({
             <button
               type="button"
               onClick={() => setApplied(null)}
-              className="text-xs text-[#263B25] underline"
+              className="text-xs text-[#06914e] underline"
             >
               Clear filter
             </button>
@@ -87,10 +87,10 @@ export default function RoomsBrowser({
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-end">
-          <label className="block text-[11px] uppercase tracking-wider text-[#5A6358]">
+          <label className="block text-[11px] uppercase tracking-wider text-[#4f6d58]">
             Check-in
-            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5">
-              <CalendarDaysIcon className="h-4 w-4 text-[#5A6358] shrink-0" />
+            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5">
+              <CalendarDaysIcon className="h-4 w-4 text-[#4f6d58] shrink-0" />
               <input
                 type="date"
                 required
@@ -107,34 +107,34 @@ export default function RoomsBrowser({
                     );
                   }
                 }}
-                className="w-full bg-transparent text-xs sm:text-sm text-[#1F2A1E] outline-none tabular-nums"
+                className="w-full bg-transparent text-xs sm:text-sm text-[#12301f] outline-none tabular-nums"
               />
             </div>
           </label>
 
-          <label className="block text-[11px] uppercase tracking-wider text-[#5A6358]">
+          <label className="block text-[11px] uppercase tracking-wider text-[#4f6d58]">
             Check-out
-            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5">
-              <CalendarDaysIcon className="h-4 w-4 text-[#5A6358] shrink-0" />
+            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5">
+              <CalendarDaysIcon className="h-4 w-4 text-[#4f6d58] shrink-0" />
               <input
                 type="date"
                 required
                 value={checkOut}
                 min={checkIn}
                 onChange={(event) => setCheckOut(event.target.value)}
-                className="w-full bg-transparent text-xs sm:text-sm text-[#1F2A1E] outline-none tabular-nums"
+                className="w-full bg-transparent text-xs sm:text-sm text-[#12301f] outline-none tabular-nums"
               />
             </div>
           </label>
 
-          <label className="block text-[11px] uppercase tracking-wider text-[#5A6358]">
+          <label className="block text-[11px] uppercase tracking-wider text-[#4f6d58]">
             Number of people
-            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5">
-              <UsersIcon className="h-4 w-4 text-[#5A6358] shrink-0" />
+            <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5">
+              <UsersIcon className="h-4 w-4 text-[#4f6d58] shrink-0" />
               <select
                 value={people}
                 onChange={(event) => setPeople(Number(event.target.value))}
-                className="w-full bg-transparent text-xs sm:text-sm text-[#1F2A1E] outline-none tabular-nums"
+                className="w-full bg-transparent text-xs sm:text-sm text-[#12301f] outline-none tabular-nums"
               >
                 {[1, 2, 3, 4, 5].map((count) => (
                   <option key={count} value={count}>
@@ -148,7 +148,7 @@ export default function RoomsBrowser({
           <button
             type="submit"
             disabled={isBuffering}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-[#263B25] px-5 py-3 text-sm font-medium text-white hover:bg-[#1E301D] disabled:opacity-70"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-[#06914e] px-5 py-3 text-sm font-medium text-white hover:bg-[#04783f] disabled:opacity-70"
           >
             {isBuffering ? (
               <>
@@ -168,14 +168,14 @@ export default function RoomsBrowser({
       {(isBuffering || applied) && (
         <div className="space-y-6">
           <div>
-            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
               AVAILABLE ROOMS
             </p>
-            <h3 className="mt-1 font-serif text-2xl sm:text-3xl font-medium text-[#1F2A1E]">
+            <h3 className="mt-1 font-serif text-2xl sm:text-3xl font-medium text-[#12301f]">
               {isBuffering ? "Checking available rooms…" : "Rooms matching your stay"}
             </h3>
             {applied && !isBuffering && (
-              <p className="mt-1 text-xs sm:text-sm text-[#5A6358] tabular-nums">
+              <p className="mt-1 text-xs sm:text-sm text-[#4f6d58] tabular-nums">
                 {applied.checkIn} to {applied.checkOut} · {applied.people}{" "}
                 {applied.people === 1 ? "person" : "people"} · {matchingRooms.length} available room
                 {matchingRooms.length === 1 ? "" : "s"}
@@ -196,14 +196,14 @@ export default function RoomsBrowser({
       <div>
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
               FIND YOUR STAY
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium mt-2">
               Browse by room type
             </h2>
           </div>
-          <Link href="/plan" className="text-xs sm:text-sm font-medium text-[#263B25] underline">
+          <Link href="/plan" className="text-xs sm:text-sm font-medium text-[#06914e] underline">
             Not sure which suite fits? Plan Your Journey →
           </Link>
         </div>
@@ -215,7 +215,7 @@ export default function RoomsBrowser({
               <Link
                 key={category.slug}
                 href={`/rooms/${category.slug}${categorySuffix ? `?${categorySuffix}` : ""}`}
-                className="group bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#1F2A1E]/10"
+                className="group bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#12301f]/10"
               >
                 <div className="aspect-[4/3] overflow-hidden">
                   <img
@@ -228,7 +228,7 @@ export default function RoomsBrowser({
                   <div className="flex justify-between items-start gap-4">
                     <div>
                       <h3 className="font-serif text-2xl font-medium">{category.title}</h3>
-                      <p className="text-sm text-[#5A6358] mt-2 leading-relaxed">
+                      <p className="text-sm text-[#4f6d58] mt-2 leading-relaxed">
                         {category.description}
                       </p>
                     </div>
@@ -236,7 +236,7 @@ export default function RoomsBrowser({
                       <ArrowRightIcon className="w-4 h-4" />
                     </span>
                   </div>
-                  <p className="text-xs text-[#5A6358] mt-5">{count} rooms to explore</p>
+                  <p className="text-xs text-[#4f6d58] mt-5">{count} rooms to explore</p>
                 </div>
               </Link>
             );

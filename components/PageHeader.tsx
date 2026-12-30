@@ -14,7 +14,7 @@ export default function PageHeader({
   return (
     <section className="relative min-h-[16rem] sm:min-h-[20rem] py-12 flex items-center overflow-hidden">
       <img src={img} alt={title} className="absolute inset-0 w-full h-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1F2A1E]/85 via-[#1F2A1E]/60 to-[#1F2A1E]/30" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#064e3b]/85 via-[#064e3b]/60 to-[#064e3b]/30" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-white">
         <div className="text-xs tracking-[0.2em] uppercase text-[#C8B08A] mb-2">
           <Link href="/" className="hover:underline">Home</Link> / {eyebrow}

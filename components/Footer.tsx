@@ -34,7 +34,7 @@ const cols = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1E301D] text-white/85 pt-16 pb-10">
+    <footer className="bg-[#064e3b] text-white/85 pt-16 pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
           <div className="space-y-4">
@@ -46,13 +46,13 @@ export default function Footer() {
               </div>
               <div>
                 <div className="font-serif text-lg font-semibold text-white">Green Haven</div>
-                <div className="text-[10px] tracking-[0.14em] uppercase text-white/60">
+                <div className="text-[10px] tracking-[0.14em] uppercase text-white/80">
                   Resort &amp; Farmyard
                 </div>
               </div>
             </div>
             <div className="text-[#C8B08A] text-xs tracking-widest">★★★★★</div>
-            <p className="text-xs leading-relaxed text-white/65">
+            <p className="text-xs leading-relaxed text-white/80">
               A tranquil eco-resort and working organic farmyard nestled in the lush plains of Sarlahi, Nepal.
             </p>
           </div>
@@ -60,7 +60,7 @@ export default function Footer() {
           {cols.map((col) => (
             <div key={col.title}>
               <h4 className="font-serif text-base text-white mb-4">{col.title}</h4>
-              <ul className="space-y-2.5 text-xs text-white/70">
+              <ul className="space-y-2.5 text-xs text-white/80">
                 {col.links.map((l) => (
                   <li key={l.label}>
                     <Link href={l.href} className="hover:text-white">
@@ -74,7 +74,7 @@ export default function Footer() {
 
           <div>
             <h4 className="font-serif text-base text-white mb-4">Stay Connected</h4>
-            <div className="space-y-2.5 text-xs text-white/70 mb-5">
+            <div className="space-y-2.5 text-xs text-white/80 mb-5">
               <p className="flex items-center gap-2">
                 <MapPinIcon className="w-4 h-4 text-[#C8B08A] shrink-0" />
                 <span>Sarlahi, Terai, Nepal</span>
@@ -102,7 +102,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
           <p>© 2026 Green Haven Resort &amp; Farmyard. All rights reserved.</p>
           <p>Sarlahi, Terai, Nepal</p>
         </div>

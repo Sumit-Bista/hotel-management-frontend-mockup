@@ -68,17 +68,17 @@ export default function SeasonalGuide() {
   const current = seasons.find((s) => s.id === activeId)!;
 
   return (
-    <section className="border-y border-[#1F2A1E]/10 bg-[#FBF9F4] py-16 lg:py-20">
+    <section className="border-y border-[#12301f]/10 bg-[#FBF9F4] py-16 lg:py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-4 space-y-3">
-            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
               WHEN TO VISIT
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#1F2A1E] leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#12301f] leading-tight">
               Sarlahi Through the Seasons
             </h2>
-            <p className="text-sm text-[#5A6358] leading-relaxed">
+            <p className="text-sm text-[#4f6d58] leading-relaxed">
               Every season shapes our farmyard harvest, outdoor dining, and the rhythm of the Terai plains.
             </p>
           </div>
@@ -94,14 +94,14 @@ export default function SeasonalGuide() {
                     onClick={() => setActiveId(season.id)}
                     className={`rounded-xl border px-4 py-3 text-left transition ${
                       selected
-                        ? "border-[#263B25] bg-[#263B25] text-white"
-                        : "border-[#1F2A1E]/12 bg-[#F7F4EC] text-[#1F2A1E] hover:border-[#263B25]/40"
+                        ? "border-[#06914e] bg-[#06914e] text-white"
+                        : "border-[#12301f]/12 bg-[#F7F4EC] text-[#12301f] hover:border-[#06914e]/40"
                     }`}
                   >
                     <span className="block font-serif text-base font-medium">{season.name}</span>
                     <span
                       className={`mt-0.5 block text-[11px] tabular-nums ${
-                        selected ? "text-white/80" : "text-[#5A6358]"
+                        selected ? "text-white/90" : "text-[#4f6d58]"
                       }`}
                     >
                       {season.months}
@@ -111,22 +111,22 @@ export default function SeasonalGuide() {
               })}
             </div>
 
-            <div className="rounded-2xl border border-[#1F2A1E]/10 bg-[#F7F4EC] p-6 sm:p-7">
-              <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-[#1F2A1E]/10 pb-4">
+            <div className="rounded-2xl border border-[#12301f]/10 bg-[#F7F4EC] p-6 sm:p-7">
+              <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-[#12301f]/10 pb-4">
                 <div>
-                  <h3 className="font-serif text-2xl font-medium text-[#1F2A1E]">
-                    {current.name} <span className="text-base font-normal text-[#5A6358]">· {current.months}</span>
+                  <h3 className="font-serif text-2xl font-medium text-[#12301f]">
+                    {current.name} <span className="text-base font-normal text-[#4f6d58]">· {current.months}</span>
                   </h3>
-                  <p className="mt-1 text-xs text-[#5A6358]">{current.pace}</p>
+                  <p className="mt-1 text-xs text-[#4f6d58]">{current.pace}</p>
                 </div>
-                <span className="rounded-full border border-[#1F2A1E]/15 bg-[#FBF9F4] px-3.5 py-1 text-xs font-medium text-[#1F2A1E] tabular-nums">
+                <span className="rounded-full border border-[#12301f]/15 bg-[#FBF9F4] px-3.5 py-1 text-xs font-medium text-[#12301f] tabular-nums">
                   {current.temp}
                 </span>
               </div>
 
-              <p className="mt-4 text-sm leading-relaxed text-[#5A6358]">{current.summary}</p>
+              <p className="mt-4 text-sm leading-relaxed text-[#4f6d58]">{current.summary}</p>
 
-              <ul className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 border-t border-[#1F2A1E]/10 pt-4 text-xs text-[#1F2A1E]">
+              <ul className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 border-t border-[#12301f]/10 pt-4 text-xs text-[#12301f]">
                 {current.highlights.map((item) => (
                   <li key={item} className="leading-relaxed">
                     — {item}
@@ -137,12 +137,12 @@ export default function SeasonalGuide() {
               <div className="mt-5 flex flex-wrap items-center gap-4">
                 <Link
                   href="/rooms"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#263B25] px-5 py-2.5 text-xs sm:text-sm font-medium text-white hover:bg-[#1E301D]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#06914e] px-5 py-2.5 text-xs sm:text-sm font-medium text-white hover:bg-[#04783f]"
                 >
                   <span>Check {current.name} Availability</span>
                   <ArrowRightIcon className="h-3.5 w-3.5" />
                 </Link>
-                <Link href="/plan" className="text-xs sm:text-sm text-[#263B25] underline">
+                <Link href="/plan" className="text-xs sm:text-sm text-[#06914e] underline">
                   Ask about seasonal dates
                 </Link>
               </div>

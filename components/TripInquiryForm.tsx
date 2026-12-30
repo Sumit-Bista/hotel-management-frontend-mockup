@@ -52,26 +52,26 @@ export default function TripInquiryForm() {
 
   if (submitted) {
     return (
-      <div className="rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-7 sm:p-8 space-y-4">
-        <p className="text-[11px] uppercase tracking-[0.2em] text-[#5A6358]">JOURNEY INQUIRY RECEIVED</p>
-        <h2 className="font-serif text-3xl font-medium text-[#1F2A1E]">
+      <div className="rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-7 sm:p-8 space-y-4">
+        <p className="text-[11px] uppercase tracking-[0.2em] text-[#4f6d58]">JOURNEY INQUIRY RECEIVED</p>
+        <h2 className="font-serif text-3xl font-medium text-[#12301f]">
           Thank you{name ? `, ${name}` : ""}.
         </h2>
-        <p className="text-sm text-[#5A6358] leading-relaxed">
-          Our host Suman Adhikari has received your <strong className="font-medium text-[#1F2A1E]">{focus}</strong> inquiry and will reach out via{" "}
-          <strong className="font-medium text-[#1F2A1E]">{contactMethod}</strong> with tailored room availability and an itinerary outline.
+        <p className="text-sm text-[#4f6d58] leading-relaxed">
+          Our host Suman Adhikari has received your <strong className="font-medium text-[#12301f]">{focus}</strong> inquiry and will reach out via{" "}
+          <strong className="font-medium text-[#12301f]">{contactMethod}</strong> with tailored room availability and an itinerary outline.
         </p>
         <div className="flex flex-wrap gap-4 pt-2">
           <Link
             href="/rooms"
-            className="inline-flex items-center rounded-full bg-[#263B25] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#1E301D]"
+            className="inline-flex items-center rounded-full bg-[#06914e] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#04783f]"
           >
             Browse Rooms
           </Link>
           <button
             type="button"
             onClick={() => setSubmitted(false)}
-            className="text-sm text-[#263B25] underline"
+            className="text-sm text-[#06914e] underline"
           >
             Send another inquiry
           </button>
@@ -83,25 +83,25 @@ export default function TripInquiryForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-5 rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-5 sm:p-7"
+      className="space-y-5 rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-5 sm:p-7"
     >
       <div>
-        <h2 className="font-serif text-2xl font-medium text-[#1F2A1E]">Plan your stay with us</h2>
-        <p className="mt-1 text-xs text-[#5A6358]">
+        <h2 className="font-serif text-2xl font-medium text-[#12301f]">Plan your stay with us</h2>
+        <p className="mt-1 text-xs text-[#4f6d58]">
           Not ready to pick a specific room? Share your dates and interests for a custom proposal.
         </p>
       </div>
 
       <fieldset className="space-y-2">
-        <legend className="text-xs font-medium text-[#5A6358]">What brings you to Green Haven?</legend>
+        <legend className="text-xs font-medium text-[#4f6d58]">What brings you to Green Haven?</legend>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           {focuses.map((item) => (
             <label
               key={item}
               className={`flex cursor-pointer items-center justify-between rounded-xl border bg-white px-3.5 py-2.5 text-xs sm:text-sm ${
                 focus === item
-                  ? "border-[#263B25] font-medium text-[#1F2A1E]"
-                  : "border-[#1F2A1E]/15 text-[#5A6358]"
+                  ? "border-[#06914e] font-medium text-[#12301f]"
+                  : "border-[#12301f]/15 text-[#4f6d58]"
               }`}
             >
               <span>{item}</span>
@@ -111,7 +111,7 @@ export default function TripInquiryForm() {
                 value={item}
                 checked={focus === item}
                 onChange={() => setFocus(item)}
-                className="accent-[#263B25]"
+                className="accent-[#06914e]"
               />
             </label>
           ))}
@@ -119,61 +119,61 @@ export default function TripInquiryForm() {
       </fieldset>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Your name or organization
           <input
             name="name"
             required
             placeholder="Full name or group name"
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Email address
           <input
             name="email"
             type="email"
             required
             placeholder="you@example.com"
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Phone / WhatsApp
           <input
             name="phone"
             type="tel"
             required
             placeholder="+977 ..."
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Preferred contact method
           <select
             value={contactMethod}
             onChange={(event) => setContactMethod(event.target.value as (typeof contactMethods)[number])}
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           >
             {contactMethods.map((m) => (
               <option key={m} value={m}>{m}</option>
             ))}
           </select>
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Preferred month / season
           <input
             name="season"
             placeholder="e.g. Late November or Winter"
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           />
         </label>
-        <label className="text-xs font-medium text-[#5A6358]">
+        <label className="text-xs font-medium text-[#4f6d58]">
           Estimated nights
           <select
             name="nights"
             defaultValue="3 nights"
-            className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+            className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
           >
             <option>1–2 nights</option>
             <option>3 nights</option>
@@ -183,15 +183,15 @@ export default function TripInquiryForm() {
         </label>
       </div>
 
-      <fieldset className="space-y-2 border-t border-[#1F2A1E]/10 pt-4">
-        <legend className="text-xs font-medium text-[#5A6358]">Include optional arrangements</legend>
+      <fieldset className="space-y-2 border-t border-[#12301f]/10 pt-4">
+        <legend className="text-xs font-medium text-[#4f6d58]">Include optional arrangements</legend>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {addOns.map((item) => {
             const checked = selectedAddOns.includes(item);
             return (
               <label
                 key={item}
-                className="flex cursor-pointer items-center gap-2.5 rounded-xl border border-[#1F2A1E]/12 bg-white px-3 py-2.5 text-xs sm:text-sm text-[#1F2A1E]"
+                className="flex cursor-pointer items-center gap-2.5 rounded-xl border border-[#12301f]/12 bg-white px-3 py-2.5 text-xs sm:text-sm text-[#12301f]"
               >
                 <input
                   type="checkbox"
@@ -201,7 +201,7 @@ export default function TripInquiryForm() {
                       event.target.checked ? [...prev, item] : prev.filter((x) => x !== item)
                     )
                   }
-                  className="accent-[#263B25]"
+                  className="accent-[#06914e]"
                 />
                 <span>{item}</span>
               </label>
@@ -210,19 +210,19 @@ export default function TripInquiryForm() {
         </div>
       </fieldset>
 
-      <label className="block text-xs font-medium text-[#5A6358]">
+      <label className="block text-xs font-medium text-[#4f6d58]">
         Notes or questions <span className="font-normal">(optional)</span>
         <textarea
           name="notes"
           rows={3}
           placeholder="Group size, dietary preferences, or special celebrations..."
-          className="mt-1.5 w-full rounded-xl border border-[#1F2A1E]/15 bg-white px-3 py-2.5 text-sm text-[#1F2A1E]"
+          className="mt-1.5 w-full rounded-xl border border-[#12301f]/15 bg-white px-3 py-2.5 text-sm text-[#12301f]"
         />
       </label>
 
       <button
         type="submit"
-        className="w-full sm:w-auto rounded-full bg-[#263B25] px-6 py-3 text-sm font-medium text-white hover:bg-[#1E301D]"
+        className="w-full sm:w-auto rounded-full bg-[#06914e] px-6 py-3 text-sm font-medium text-white hover:bg-[#04783f]"
       >
         Send Journey Inquiry
       </button>

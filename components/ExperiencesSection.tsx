@@ -40,13 +40,13 @@ export default function ExperiencesSection() {
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-3 space-y-3">
-          <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+          <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
             EXPERIENCES
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#1F2A1E] leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#12301f] leading-tight">
             More Ways to Reconnect
           </h2>
-          <p className="text-sm text-[#5A6358] leading-relaxed">
+          <p className="text-sm text-[#4f6d58] leading-relaxed">
             Slow mornings, mindful movement, and authentic Terai hospitality crafted for every age.
           </p>
         </div>
@@ -62,11 +62,11 @@ export default function ExperiencesSection() {
                     alt={item.title}
                     className="w-full h-full object-cover"
                   />
-                  <span className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-full bg-[#FBF9F4] text-[#263B25] flex items-center justify-center shadow-sm">
+                  <span className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-full bg-[#FBF9F4] text-[#06914e] flex items-center justify-center shadow-sm">
                     <Icon className="w-4 h-4" />
                   </span>
                 </div>
-                <p className="text-sm font-medium text-[#1F2A1E]">{item.title}</p>
+                <p className="text-sm font-medium text-[#12301f]">{item.title}</p>
               </Link>
             );
           })}

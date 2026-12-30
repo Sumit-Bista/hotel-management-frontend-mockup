@@ -18,11 +18,11 @@ export default function PlanJourneyPage() {
           <TripInquiryForm />
           <div className="space-y-6 lg:sticky lg:top-24">
             <ConciergeCard />
-            <div className="rounded-2xl border border-[#1F2A1E]/10 bg-[#FBF9F4] p-5 sm:p-6 space-y-2.5">
-              <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#5A6358]">
+            <div className="rounded-2xl border border-[#12301f]/10 bg-[#FBF9F4] p-5 sm:p-6 space-y-2.5">
+              <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#4f6d58]">
                 HOW IT WORKS
               </p>
-              <ol className="space-y-2 text-xs sm:text-sm text-[#5A6358] list-decimal list-inside leading-relaxed">
+              <ol className="space-y-2 text-xs sm:text-sm text-[#4f6d58] list-decimal list-inside leading-relaxed">
                 <li>Share your preferred season, stay focus, and contact method.</li>
                 <li>Receive room suggestions and Janakpur/Simara transfer timings within 24 hours.</li>
                 <li>Confirm your room and complete pre-arrival check-in when ready.</li>

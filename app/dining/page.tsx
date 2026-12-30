@@ -41,16 +41,16 @@ export default function DiningPage() {
           return (
             <div
               key={v.title}
-              className="grid grid-cols-1 lg:grid-cols-12 bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#1F2A1E]/8"
+              className="grid grid-cols-1 lg:grid-cols-12 bg-[#FBF9F4] rounded-2xl overflow-hidden border border-[#12301f]/8"
             >
               <div className="lg:col-span-5 aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[260px]">
                 <img src={v.img} alt={v.title} className="w-full h-full object-cover" />
               </div>
               <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center space-y-3">
                 <Icon className="w-6 h-6 text-[#C8B08A]" />
-                <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#1F2A1E]">{v.title}</h2>
-                <p className="text-xs uppercase tracking-wider text-[#5A6358]">{v.hours}</p>
-                <p className="text-sm text-[#5A6358] leading-relaxed max-w-xl">{v.desc}</p>
+                <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#12301f]">{v.title}</h2>
+                <p className="text-xs uppercase tracking-wider text-[#4f6d58]">{v.hours}</p>
+                <p className="text-sm text-[#4f6d58] leading-relaxed max-w-xl">{v.desc}</p>
               </div>
             </div>
           );

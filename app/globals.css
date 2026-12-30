@@ -5,14 +5,14 @@
   --font-sans: var(--font-dm-sans), system-ui, sans-serif;
   --color-cream: #F7F4EC;
   --color-ivory: #FBF9F4;
-  --color-forest: #263B25;
-  --color-forest-dark: #1E301D;
+  --color-forest: #06914e;
+  --color-forest-dark: #04783f;
   --color-gold: #C8B08A;
-  --color-ink: #1F2A1E;
-  --color-sage: #5A6358;
+  --color-ink: #12301f;
+  --color-sage: #4f6d58;
 }
 
 body {
   background-color: #F7F4EC;
-  color: #1F2A1E;
+  color: #12301f;
 }

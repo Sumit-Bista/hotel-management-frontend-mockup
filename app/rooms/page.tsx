@@ -31,7 +31,7 @@ export default function RoomsPage({
         desc="Choose a stay that suits your visit, then check the rooms and their current availability."
         img="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=80"
       />
-      <Suspense fallback={<div className="max-w-7xl mx-auto px-4 py-14 text-sm text-[#5A6358]">Loading rooms…</div>}>
+      <Suspense fallback={<div className="max-w-7xl mx-auto px-4 py-14 text-sm text-[#4f6d58]">Loading rooms…</div>}>
         <RoomsContent searchParams={searchParams} />
       </Suspense>
     </>

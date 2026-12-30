@@ -3,13 +3,13 @@ import { ArrowRightIcon } from "@heroicons/react/24/outline";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[500px] sm:min-h-[600px] flex items-center overflow-hidden">
+    <section className="relative min-h-[560px] sm:min-h-[660px] lg:min-h-[700px] flex items-center overflow-hidden">
       <img
         src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85"
         alt="Green Haven tropical eco-resort pool"
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#182617]/85 via-[#182617]/55 to-[#182617]/15" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#064e3b]/85 via-[#064e3b]/55 to-[#064e3b]/15" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-12 pb-24 sm:py-24">
         <div className="max-w-xl text-white">
@@ -25,14 +25,14 @@ export default function Hero() {
           <div className="flex flex-wrap items-center gap-3.5">
             <Link
               href="/rooms"
-              className="inline-flex items-center gap-2 bg-[#263B25] text-white text-sm font-medium px-6 py-3 rounded-full hover:bg-[#1E301D]"
+              className="inline-flex items-center gap-2 bg-[#06914e] text-white text-sm font-medium px-6 py-3 rounded-full hover:bg-[#04783f]"
             >
               <span>Book Your Stay</span>
               <ArrowRightIcon className="w-4 h-4" />
             </Link>
             <Link
               href="/plan"
-              className="inline-flex items-center bg-[#FBF9F4] text-[#1F2A1E] text-sm font-medium px-6 py-3 rounded-full hover:bg-[#F7F4EC]"
+              className="inline-flex items-center bg-[#FBF9F4] text-[#12301f] text-sm font-medium px-6 py-3 rounded-full hover:bg-[#F7F4EC]"
             >
               Plan Your Journey
             </Link>
